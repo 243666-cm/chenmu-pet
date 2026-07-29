@@ -1,0 +1,10 @@
+#!/system/bin/sh
+# 陈木的小海豹桌宠 - 启动脚本
+# 安装后执行以下命令启动小海豹
+
+# 方法1: 直接点击应用图标启动
+# 方法2: ADB 命令启动
+am start -n com.chenmu.pet/.MainActivity
+
+# 如果需要停止悬浮窗:
+# adb shell am force-stop com.chenmu.pet
